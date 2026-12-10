@@ -99,7 +99,7 @@ h1, h2, h3 {
 .hero p {
   font-size: 1.2rem;
   color: var(--color-muted);
-  margin: 0 0 2rem;
+  margin: 0;
 }
 
 .button {
